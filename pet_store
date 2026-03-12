@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <title>Critter Companions - Pet Store</title>
+    </head>
+    <body>
+        <h1>Critter Companions</h1>
+        <p>Critter Companions is your one-stop shop for all your pet's needs!</p>
+        <h2>Contact Information</h2>
+        <ul>
+            <li>Phone: (555) 555-5555</li>
+            <li>Email: info@crittercompanions.com</li>
+        </ul>
+        <img src="https://placehold.co/600x400" alt="Image of a cute pet">
+    </body>
+</html>
